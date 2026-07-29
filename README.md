@@ -1,4 +1,4 @@
-# Mini Compiler & Web Playground
+# Mini Compiler & Web Playground 
 
 A comprehensive demonstration of a compiler's lifecycle, featuring a custom-built C++ compiler core integrated with a modern React-based web interface. This project showcases the fundamental stages of compilation, from lexical analysis to binary machine code generation and execution.
 
