@@ -8,7 +8,6 @@ This project consists of two main components:
 1.  **Compiler Core (C++)**: An educational compiler that processes a simple source language, providing detailed insights into each compilation step.
 2.  **Web Interface (React & Node.js)**: A premium "Playground" style web application where users can write code, compile it in real-time, and view the multi-stage output.
 
----
 
 ## 🛠️ Compiler Features
 
