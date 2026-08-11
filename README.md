@@ -2,7 +2,7 @@
 
 A comprehensive demonstration of a compiler's lifecycle, featuring a custom-built C++ compiler core integrated with a modern React-based web interface. This project showcases the fundamental stages of compilation, from lexical analysis to binary machine code generation and execution.
 
-## 🚀 Overview
+## Overview
 
 This project consists of two main components:
 1.  **Compiler Core (C++)**: An educational compiler that processes a simple source language, providing detailed insights into each compilation step.
